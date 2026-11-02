@@ -1,0 +1,9 @@
+mode,threads,limit,milliseconds,maxActive
+global,1,1,141.435,1
+global,1,4,99.448,1
+global,4,1,90.721,1
+global,4,4,48.437,4
+path,1,1,87.118,1
+path,1,4,82.369,1
+path,4,1,85.081,1
+path,4,4,37.868,4
